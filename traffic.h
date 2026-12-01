@@ -3,5 +3,6 @@
 
 void enterDensity();
 void displaySignalStatus();
+void saveRecord();
 
 #endif
