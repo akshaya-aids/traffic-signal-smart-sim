@@ -72,3 +72,25 @@ void displayCongestionAlert()
         printf("Immediate traffic monitoring required.\n");
     }
 }
+void recommendSignalTiming()
+{
+    if (density == -1)
+    {
+        printf("Please enter traffic density first!\n");
+    }
+    else if (density <= 30)
+    {
+        printf("\nLOW traffic detected.\n");
+        printf("Recommended Green Signal Time: 15 seconds\n");
+    }
+    else if (density <= 70)
+    {
+        printf("\nMEDIUM traffic detected.\n");
+        printf("Recommended Green Signal Time: 30 seconds\n");
+    }
+    else
+    {
+        printf("\nHIGH traffic detected.\n");
+        printf("Recommended Green Signal Time: 45 seconds\n");
+    }
+}
