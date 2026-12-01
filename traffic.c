@@ -51,3 +51,24 @@ void displayDirectionGuidance()
 
     currentDirection = (currentDirection + 1) % 4;
 }
+
+void displayCongestionAlert()
+{
+    if (density == -1)
+    {
+        printf("Please enter traffic density first!\n");
+    }
+    else if (density <= 30)
+    {
+        printf("\nNo traffic congestion detected.\n");
+    }
+    else if (density <= 70)
+    {
+        printf("\nMODERATE TRAFFIC CONGESTION!\n");
+    }
+    else
+    {
+        printf("\nSEVERE TRAFFIC CONGESTION!\n");
+        printf("Immediate traffic monitoring required.\n");
+    }
+}

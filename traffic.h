@@ -7,5 +7,9 @@ void enterDensity();
 void displaySignalStatus();
 void saveRecord();
 void displayDirectionGuidance();
+void displayCongestionAlert();
+void recommendSignalTiming();
+void displayTrafficStatistics();
+void displayTrafficHistory();
 
 #endif
