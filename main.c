@@ -10,7 +10,8 @@ int main()
         printf("\n--- SMART TRAFFIC SIGNAL SIMULATOR ---\n");
         printf("1. Enter Traffic Density\n");
         printf("2. Display Signal Status\n");
-        printf("3. Exit\n");
+        printf("3. Direction Guidance\n");
+        printf("4. Exit\n");
         printf("Enter your choice: ");
         scanf("%d", &choice);
 
@@ -25,6 +26,10 @@ int main()
                 break;
 
             case 3:
+                displayDirectionGuidance();
+                break;
+
+            case 4:
                 printf("Exiting simulator...\n");
                 return 0;
 
