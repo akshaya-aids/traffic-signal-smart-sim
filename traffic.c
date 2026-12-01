@@ -2,6 +2,7 @@
 #include "traffic.h"
 
 int density = -1;
+int currentDirection = 0;
 
 void enterDensity()
 {
@@ -35,4 +36,18 @@ void displaySignalStatus()
         printf("Current Signal: YELLOW\n");
     else
         printf("Current Signal: GREEN\n");
+}
+
+void displayDirectionGuidance()
+{
+    printf("\n========== DIRECTION GUIDANCE ==========\n");
+
+    printf("NORTH : %s\n", currentDirection == 0 ? "GO" : "STOP");
+    printf("EAST  : %s\n", currentDirection == 1 ? "GO" : "STOP");
+    printf("SOUTH : %s\n", currentDirection == 2 ? "GO" : "STOP");
+    printf("WEST  : %s\n", currentDirection == 3 ? "GO" : "STOP");
+
+    printf("=========================================\n");
+
+    currentDirection = (currentDirection + 1) % 4;
 }
